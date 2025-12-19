@@ -121,7 +121,7 @@
         </ul>
 
         <p>@lang('Check your mock test results here:')
-        <strong><a href="https://admission.hittcenter.com">admission.hittcenter.com</a></strong></p>
+        <strong><a href="https://mocktest.hittcenter.com">mocktest.hittcenter.com</a></strong></p>
         
     </div>
     <!-- Footer Section -->
