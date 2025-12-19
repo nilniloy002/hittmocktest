@@ -11,7 +11,7 @@
 
     <title>@yield('page-title') - {{ setting('app_name') }}</title>
 
-    <link rel="icon" type="image/png" href="{{ url('assets/img/icons/stsicon.png') }}"/>
+    <link rel="icon" type="image/png" href="{{ url('assets/img/icons/hitticon.webp') }}"/>
    
     <meta name="application-name" content="{{ setting('app_name') }}"/>
     <meta name="msapplication-TileColor" content="#FFFFFF" />

@@ -17,7 +17,7 @@
     <meta property="og:url" content="{{ url()->current() }}">
     
     <!-- Favicon -->
-    <link rel="icon" href="https://sts.institute/wp-content/uploads/2024/08/cropped-Logo-Fav.-Icon-02-192x192.png" type="image/x-icon">
+    <link rel="icon" href="https://hittcenter.com/wp-content/uploads/2025/05/cropped-Favicon-logo-01-180x180.png" type="image/x-icon">
 
     <title>@lang('Check Candidate Mock Test Result')</title>
 
@@ -40,7 +40,7 @@
 
     @stack('styles')
 </head>
-<body style="background-color: #192335;">
+<body style="background-color: #eab308 ;">
 
     <!-- Page Wrapper -->
     <div class="min-h-screen flex items-center justify-center p-6">
@@ -50,7 +50,7 @@
             
             <!-- Logo and Heading -->
             <div class="mb-6 text-center">
-                <img src="https://sts.institute/wp-content/uploads/2024/08/Logo-v2-01.png" alt="Logo" class="mx-auto h-11">
+                <img src="https://hittcenter.com/wp-content/uploads/2025/05/Untitled-2-04-460x60.png" alt="Logo" class="mx-auto h-8">
                 <h2 class="text-3xl font-bold text-center flex-1 mt-5" style="font-size: 20px;color: #192335;">@lang('Check Your Mock Test Result')</h2>
             </div>
             
@@ -74,7 +74,7 @@
 
             <!-- Submit Button -->
             <div class="mb-4">
-                <button type="submit" class="w-full py-2 bg-red-600 text-white font-semibold rounded-lg hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-opacity-50">
+                <button type="submit" class="w-full py-2 bg-zinc-900 text-white font-semibold rounded-lg hover:bg-yellow-500 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-opacity-50">
                     @lang('Get Result')
                 </button>
             </div>

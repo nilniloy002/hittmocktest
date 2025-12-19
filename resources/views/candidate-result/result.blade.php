@@ -16,7 +16,7 @@
     <meta property="og:url" content="{{ url()->current() }}">
     
     <!-- Favicon -->
-    <link rel="icon" href="https://sts.institute/wp-content/uploads/2024/08/cropped-Logo-Fav.-Icon-02-192x192.png" type="image/x-icon">
+    <link rel="icon" href="https://hittcenter.com/wp-content/uploads/2025/05/cropped-Favicon-logo-01-180x180.png" type="image/x-icon">
 
     <title>@lang('Candidate Result')</title>
 
@@ -27,7 +27,7 @@
         /* Apply Roboto font to the entire page */
         body {
             font-family: 'Roboto', sans-serif;
-            background-color: #192335;
+            background-color: #eab308;
         }
         /* Hide elements that should not be printed */
         @media print {
@@ -44,7 +44,7 @@
             
             <!-- Logo and Heading -->
             <div class="mb-6 text-center">
-                <img src="https://sts.institute/wp-content/uploads/2024/08/Logo-v2-01.png" alt="Logo" class="mx-auto h-11">
+                <img src="https://hittcenter.com/wp-content/uploads/2025/05/Untitled-2-04-460x60.png" alt="Logo" class="mx-auto h-8">
                 <h2 class="text-2xl font-semibold text-center text-gray-800 mb-6 mt-5">@lang('Your Mock Test Result')</h2>
             </div>
 

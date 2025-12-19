@@ -35,7 +35,7 @@
 </head>
 <body>
     <!-- <div class="header">
-        <img src="https://sts.institute/wp-content/uploads/2024/08/Logo-v2-01.png" alt="@lang('Logo')">
+        <img src="https://hittcenter.com/wp-content/uploads/2025/05/Untitled-2-04-460x60.png" alt="@lang('Logo')">
         <h2>@lang('IELTS Mock Test Booking Token | STS')</h2>
         @if(isset($details['lrwTime']) && $details['lrwTime'] == "10:30AM-02:30PM")
             <h3>@lang('Reporting Date & Time'): {{ $details['examDate'] }} | <span class="highlight">@lang('09:45 AM')</h3>
@@ -45,8 +45,10 @@
     </div> -->
 
     <div class="header">
-    <img src="https://sts.institute/wp-content/uploads/2024/08/Logo-v2-01.png" alt="@lang('Logo')">
-    <h2>@lang('IELTS Mock Test Booking Token | STS')</h2>
+    <img src="https://hittcenter.com/wp-content/uploads/2025/05/Untitled-2-04-460x60.png" alt="@lang('Logo')">
+    
+    
+    <h2>@lang('IELTS Mock Test Booking Token | HITT Center')</h2>
 <!-- 
         @php
             $specialExamDates = ['04-03-2025', '11-03-2025', '18-03-2025', '25-03-2025'];
@@ -119,16 +121,16 @@
         </ul>
 
         <p>@lang('Check your mock test results here:')
-        <strong><a href="https://mocktest.sts.institute">https://mocktest.sts.institute</a></strong></p>
+        <strong><a href="https://admission.hittcenter.com">admission.hittcenter.com</a></strong></p>
         
     </div>
     <!-- Footer Section -->
     <div class="footer">
         @lang('For any queries, please contact us at') 
-        <a href="mailto:mocktest@sts.institute">mocktest@sts.institute</a>.
+        <a href="mailto:info@hittcenter.com">info@hittcenter.com</a>.
         <br>
        
-        @lang('Thank you for choosing STS Institute. Best wishes for your test!')
+        @lang('Thank you for choosing HITT Center. Best wishes for your test!')
     </div>
 </body>
 </html>

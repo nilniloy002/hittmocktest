@@ -55,7 +55,7 @@
 <body>
     <div class="container">
         <div class="header">
-        <img src="https://sts.institute/wp-content/uploads/2024/08/Logo-v2-01.png" alt="@lang('Logo')">
+        <img src="https://hittcenter.com/wp-content/uploads/2025/05/Untitled-2-04-460x60.png" alt="@lang('Logo')" height="30">
             <h2>Speaking Test Schedule</h2>
         </div>
         <div class="content">

@@ -13,7 +13,7 @@
                 @lang('Login')
             </h5> -->
             <div class="text-center">
-        <img src="https://sts.institute/wp-content/uploads/2024/08/Logo-v2-01.png" alt="{{ setting('app_name') }}" height="50">
+        <img src="https://hittcenter.com/wp-content/uploads/2025/05/Untitled-2-04-460x60.png" alt="{{ setting('app_name') }}" height="30">
     </div>
 
             <div class="p-4">

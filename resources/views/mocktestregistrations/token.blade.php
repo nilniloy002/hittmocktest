@@ -22,7 +22,7 @@
         }
 
         .header img {
-            max-width: 1.0in;
+            max-width: 1.5in;
             margin-bottom: 5px;
         }
 
@@ -84,7 +84,7 @@
 <body>
     <!-- Header Section -->
     <div class="header">
-        <img src="https://sts.institute/wp-content/uploads/2024/08/Logo-v2-01.png" alt="@lang('Logo')">
+        <img src="https://hittcenter.com/wp-content/uploads/2025/05/Untitled-2-04-460x60.png" alt="@lang('Logo')">
         <h2>@lang('IELTS Mock Test Booking Token')</h2>
         <p><strong>@lang('Exam Date'):</strong> {{ $details['examDate'] }}</p>
         <p><strong>@lang('LRW Time'):</strong> <span class="highlight">{{ $details['lrwTime'] }}</p>

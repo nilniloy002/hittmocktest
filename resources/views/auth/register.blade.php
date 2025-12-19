@@ -10,7 +10,7 @@
 
     <div class="col-md-8 col-lg-6 col-xl-5 mx-auto my-10p">
         <div class="text-center">
-            <img src="https://sts.institute/wp-content/uploads/2024/08/Logo-v2-01.png" alt="{{ setting('app_name') }}" height="60">
+        <img src="https://hittcenter.com/wp-content/uploads/2025/05/Untitled-2-04-460x60.png" alt="Logo" height="30">
         </div>
 
         <div class="card mt-5">
