@@ -3,7 +3,7 @@
     <div class="navbar-brand-wrapper d-flex align-items-center justify-content-center">
         <a class="navbar-brand mr-0" href="{{ url('/') }}">
             <img src="https://hittcenter.com/wp-content/uploads/2025/05/Untitled-2-04-460x60.png" class="logo-lg" height="30" alt="{{ setting('app_name') }}">
-            <img src="{{ url('assets/img/logo-no-text.png') }}" class="logo-sm" height="30" alt="{{ setting('app_name') }}">
+            <img src="{{ url('assets/img/icons/hitticon.webp') }}" class="logo-sm" height="50" alt="{{ setting('app_name') }}">
         </a>
     </div>
 

@@ -45,8 +45,8 @@
     </div> -->
 
     <div class="header">
-    <img src="https://hittcenter.com/wp-content/uploads/2025/05/Untitled-2-04-460x60.png" alt="@lang('Logo')">
-    
+    <img src="https://hittcenter.com/wp-content/uploads/2025/12/sts-hitt-01-01.png" alt="@lang('Logo')" style="max-width: 300px; height: auto;">
+
     
     <h2>@lang('IELTS Mock Test Booking Token | HITT Center')</h2>
 <!-- 

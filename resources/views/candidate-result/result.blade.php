@@ -44,7 +44,7 @@
             
             <!-- Logo and Heading -->
             <div class="mb-6 text-center">
-                <img src="https://hittcenter.com/wp-content/uploads/2025/05/Untitled-2-04-460x60.png" alt="Logo" class="mx-auto h-8">
+                <img src="https://hittcenter.com/wp-content/uploads/2025/12/sts-hitt-01-01.png" alt="Logo" class="mx-auto h-12">
                 <h2 class="text-2xl font-semibold text-center text-gray-800 mb-6 mt-5">@lang('Your Mock Test Result')</h2>
             </div>
 
